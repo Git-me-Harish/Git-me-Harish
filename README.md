@@ -20,7 +20,7 @@
 
 <td width="65%" valign="center" style="border:none;">
 
-<h1>Hey! there, I'm Sri Harish 🙋🏻‍♀️</h1>
+<h1>Hey ! there, I'm Sri Harish 🙋🏻‍♀️</h1>
 
 <div align="left">
 
