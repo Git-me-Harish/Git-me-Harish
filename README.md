@@ -175,7 +175,7 @@
 <td width="65%" align="center" valign="top" style="border:none;">
 
 <img 
-  src="https://github-readme-stats-sigma-five.vercel.app/api?username=git-me-harish&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" 
+  src="https://github-readme-stats.vercel.app/api?username=git-me-harish&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" 
   width="100%"
   alt="GitHub Stats" 
 />
@@ -208,7 +208,7 @@
 <br/><br/>
 
 <img 
-  src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=git-me-harish&layout=compact&theme=tokyonight&hide_border=true"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=git-me-harish&layout=compact&theme=tokyonight&hide_border=true"
   width="120%"
   alt="Top Languages"
 />
